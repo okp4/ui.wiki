@@ -1,6 +1,6 @@
 ## 💻 Local Development
 
-Please `Fork` and `git clone` the `okp4/ui project`, then:
+Please `git clone` the `okp4/ui project`, then:
 
 ```
 $ yarn      # install all dependencies
