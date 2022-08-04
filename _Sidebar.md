@@ -7,5 +7,6 @@
 ## Contributing
 
 - [[Development]]
+- [[How To Contribute]]
 - [[Create A Story]]
 
