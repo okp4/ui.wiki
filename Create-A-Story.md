@@ -4,7 +4,7 @@
 
 Our OKP4 design system uses a tool called [Storybook](https://storybook.js.org/) which allows us to expose all our components through a catalog. 📖
 
-You can have a look [here](https://ui.okp4.space/)to see what it looks like.
+You can have a look [here](https://ui.okp4.space/) to see what it looks like.
 
 This catalog has the advantage of offering the developer the possibility to take in hand and play with each component through its properties.
 
