@@ -9,10 +9,10 @@ There are many ways to help improve the library, you can:
 - report/fix bugs
 - participate in discussions/issues
 
-## Propose new UI features
+## 👩‍🎨 🧑‍🎨 new UI features
 
-## Help to feed and improve the documentation
+## 🤓 Help to feed and improve the documentation
 
-## Report/fix bugs
+## 🪱🔫 Report/fix bugs
 
-## Participate in discussions/issues
+## 👥 Participate in discussions/issues
