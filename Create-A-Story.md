@@ -55,9 +55,12 @@ It is essential for the developer to have access to the code related to the use 
 
 This will allow it to have access to the context related to the use of the component
 
-That's why you need to use the `<Canvas>` element exposed by Storybook which allows to display a "Show Code" button .
+That's why you need to use the `<Canvas>` element exposed by Storybook which allows to display a "Show Code" button . 
+
+It must be used for every Story except for the `Overview` one.
 
 Example of use:
+
 ```tsx
 <Canvas isColumn>
   <Story name="Controlled">
@@ -118,7 +121,7 @@ For example:
 
 We should also remember to add a link to the internationalization guide:
 
-```
+```mdx
 See <a href="?path=/docs/guidelines-internationalization--page">internationalization</a>
 for information on how to load translations.
 ```
