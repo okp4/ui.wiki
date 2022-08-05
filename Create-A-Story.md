@@ -88,7 +88,7 @@ This is what the developer will see:
 ## ☀️ 🌚 Theme Switcher
 
 The theme switcher must be used for any themed component.
-It must be positioned above each story in order not to believe that it is part of the component (it is only present to simulate the change of theme for the component).
+It should be positioned above each story in order not to confuse it as a part of the component (it is only present to simulate the change of theme for the component).
 
 ```jsx
 <ThemeProvider>
@@ -126,7 +126,7 @@ See <a href="?path=/docs/guidelines-internationalization--page">internationaliza
 for information on how to load translations.
 ```
 
-## 🎮 Properties Controls
+## 🎮 Property Controls
 
 The component you want to expose contains properties.
 
