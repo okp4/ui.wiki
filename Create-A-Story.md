@@ -18,12 +18,76 @@ Well, you need to create a folder with the name of your component: e.g. `myCompo
 
 `myComponent` will contain at least its story `MyComponent.stories.mdx`, and may also contain a stylesheet, an i18n folder for translations...
 
+## 🥇 Badges
+
+Each component must be assigned a badge:
+
+[![stability-stable](https://img.shields.io/badge/stability-stable-green.svg)](https://github.com/emersion/stability-badges#stable)
+[![stability-unstable](https://img.shields.io/badge/stability-unstable-yellow.svg)](https://github.com/emersion/stability-badges#unstable)
+[![stability-experimental](https://img.shields.io/badge/stability-experimental-orange.svg)](https://github.com/emersion/stability-badges#experimental)
+[![stability-frozen](https://img.shields.io/badge/stability-frozen-blue.svg)](https://github.com/emersion/stability-badges#frozen)
+[![stability-deprecated](https://img.shields.io/badge/stability-deprecated-red.svg)](https://github.com/emersion/stability-badges#deprecated)
+
+You can get more details on the use [here](https://github.com/emersion/stability-badges).
+
+## 📃 Story Template
+
+Each story must follow a certain formalism in order to have all our stories standardized.
+In order of reading, you will find:
+
+- Imports
+- Meta tag with its title, affiliated component, parameters, decorators ...
+- Component Name
+- A very short description of this component
+- A stable/unstable badge 
+- A complete description
+- Overview of the component with an affiliated story
+- Properties with the affiliated ArgsTable
+- Each property must be detailed (description, default value if any, each property value detailed by a story in a canvas)
+- Responsiveness (optional)
+- Internationalization (optional - if the component comes with translations files )
+- Prerequisites (optional)
+- Notes (optional: e.g. evolutions to come...)
+
+## 🔎 Code Display
+
+It is essential for the developer to have access to the code related to the use of the component in order to help him in his understanding.
+
+This will allow it to have access to the context related to the use of the component
+
+That's why you need to use the `<Canvas>` element exposed by Storybook which allows to display a "Show Code" button .
+
+Example of use:
+```tsx
+<Canvas isColumn>
+  <Story name="Controlled">
+    {args => {
+      const [value, setValue] = useState('I am controlled: value is passed by my parent')
+      const handleChange = event => {
+        setValue(event.target.value)
+        console.log(`My new value is : ${event.target.value}`)
+      }
+      return (
+        <div style={{ display: 'flex', justifyContent: 'center', maxWidth: '100%' }}>
+          <TextField value={value} onChange={handleChange} fullWidth />
+        </div>
+      )
+    }}
+  </Story>
+</Canvas>
+```
+
+This is what the developer will see:
+
+![Capture d’écran 2022-08-05 à 10 42 54](https://user-images.githubusercontent.com/35332974/183039200-3d51fb98-ee52-4d7e-b4b6-f5720a2743ae.png)
+
+
 ## ☀️ 🌚 Theme Switcher
 
 The theme switcher must be used for any themed component.
 It must be positioned above each story in order not to believe that it is part of the component (it is only present to simulate the change of theme for the component).
 
-```
+```jsx
 <ThemeProvider>
   <div style={{ padding: '20px 30px' }}>
     <ThemeSwitcher />
@@ -40,11 +104,11 @@ Examples:
 
 ## 🇫🇷 🇬🇧 Internationalization
 
-If the component you have created is internationalized and comes with its translation files, then it is important to expose its translation keys in order to facilitate the developer's work.
+If the component you have created is internationalized and comes with its translation files, then it is important to expose the file name and its translation keys in order to facilitate the developer's work.
 
 For example: 
 
-```
+```tsx
 ##### **`myComponent_en.json`**
 
 {
@@ -73,7 +137,7 @@ The developer will find it easier to modify `isOpened` which is a Boolean proper
 
 Here is how to disable a control:
 
-```
+```jsx
 <Story
   name="Overview"
   argTypes={{
@@ -90,28 +154,8 @@ Here is how to disable a control:
 
 ```
 
-
-## 📃 Story Template
-
-Each story must follow a certain formalism in order to have all our stories standardized.
-In order of reading, you will find:
-
-- Imports
-- Meta tag with its title, affiliated component, parameters, decorators ...
-- Component Name
-- A very short description of this component
-- A stable/unstable badge 
-- A complete description
-- Overview of the component with an affiliated story
-- Properties with the affiliated ArgsTable
-- Each property must be detailed (description, default value if any, each property value detailed by a story in a canvas)
-- Responsiveness (optional)
-- Internationalization (optional - if the component comes with translations files )
-- Prerequisites (optional)
-- Notes (optional: e.g. evolutions to come...)
-
 ## ✏️ Story Example
-```mdx
+```jsx
 import { ArgsTable, Meta, Story, Canvas } from '@storybook/addon-docs'
 import { LanguageSwitcher } from 'ui/atoms/languageSwitcher/LanguageSwitcher'
 import { ThemeProvider } from 'ui/atoms/theme/ThemeProvider'
