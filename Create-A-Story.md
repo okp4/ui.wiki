@@ -42,7 +42,7 @@ Examples:
 
 If the component you have created is internationalized and comes with its translation files, then it is important to expose its translation keys in order to facilitate the developer's work.
 
-for example: 
+For example: 
 
 ```
 ##### **`myComponent_en.json`**
@@ -58,6 +58,38 @@ We should also remember to add a link to the internationalization guide:
 See <a href="?path=/docs/guidelines-internationalization--page">internationalization</a>
 for information on how to load translations.
 ```
+
+## 🎮 Properties Controls
+
+The component you want to expose contains properties.
+
+It is important that the developer can modify and play with these properties in order to see the component evolve according to the values passed to these props.
+
+Basically, controls are allowed for each property, but you can also disable them if it doesn't make sense.
+
+Indeed, we disable them when it is a property that can receive a JSX element for example, or for a function... 
+
+The developer will find it easier to modify `isOpened` which is a Boolean property or select a size rather than creating a JSX element and passing it to the property only to test the component.
+
+Here is how to disable a control:
+
+```
+<Story
+  name="Overview"
+  argTypes={{
+    lastElement: {
+      control: false,
+      table: {
+        type: { summary: 'JSX.Element' }
+      }
+    }
+  }}
+>
+  {args => <Footer lastElement={renderBrandLink()} />}
+</Story>
+
+```
+
 
 ## 📃 Story Template
 
