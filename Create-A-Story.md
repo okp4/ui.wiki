@@ -37,6 +37,19 @@ In order of reading, you will find:
 - Prerequisites (optional)
 - Notes (optional: e.g. evolutions to come...)
 
+## ☀️ 🌚 Theme Switcher
+
+The theme switcher must be used for any themed component.
+It must be positioned above each story in order not to believe that it is part of the component (it is only present to simulate the change of theme for the component).
+
+```
+<ThemeProvider>
+  <div style={{ padding: '20px 30px' }}>
+    <ThemeSwitcher />
+  </div>
+  <Story />
+</ThemeProvider>
+```
 
 ## 🇫🇷 🇬🇧 Internationalization
 
