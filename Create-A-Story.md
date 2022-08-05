@@ -18,25 +18,6 @@ Well, you need to create a folder with the name of your component: e.g. `myCompo
 
 `myComponent` will contain at least its story `MyComponent.stories.mdx`, and may also contain a stylesheet, an i18n folder for translations...
 
-## 📃 Story Template
-
-Each story must follow a certain formalism in order to have all our stories standardized.
-In order of reading, you will find:
-
-- Imports
-- Meta tag with its title, affiliated component, parameters, decorators ...
-- Component Name
-- A very short description of this component
-- A stable/unstable badge 
-- A complete description
-- Overview of the component with an affiliated story
-- Properties with the affiliated ArgsTable
-- Each property must be detailed (description, default value if any, each property value detailed by a story in a canvas)
-- Responsiveness (optional)
-- Internationalization (optional - if the component comes with translations files )
-- Prerequisites (optional)
-- Notes (optional: e.g. evolutions to come...)
-
 ## ☀️ 🌚 Theme Switcher
 
 The theme switcher must be used for any themed component.
@@ -50,6 +31,12 @@ It must be positioned above each story in order not to believe that it is part o
   <Story />
 </ThemeProvider>
 ```
+
+Examples: 
+
+![light](https://user-images.githubusercontent.com/35332974/183033143-5ff4d6cf-ce7b-4cfc-8235-9866b8465062.png)
+![dark](https://user-images.githubusercontent.com/35332974/183033139-4691b486-afdb-4e58-af56-05741abb8e47.png)
+
 
 ## 🇫🇷 🇬🇧 Internationalization
 
@@ -71,6 +58,25 @@ We should also remember to add a link to the internationalization guide:
 See <a href="?path=/docs/guidelines-internationalization--page">internationalization</a>
 for information on how to load translations.
 ```
+
+## 📃 Story Template
+
+Each story must follow a certain formalism in order to have all our stories standardized.
+In order of reading, you will find:
+
+- Imports
+- Meta tag with its title, affiliated component, parameters, decorators ...
+- Component Name
+- A very short description of this component
+- A stable/unstable badge 
+- A complete description
+- Overview of the component with an affiliated story
+- Properties with the affiliated ArgsTable
+- Each property must be detailed (description, default value if any, each property value detailed by a story in a canvas)
+- Responsiveness (optional)
+- Internationalization (optional - if the component comes with translations files )
+- Prerequisites (optional)
+- Notes (optional: e.g. evolutions to come...)
 
 ## ✏️ Story Example
 ```mdx
