@@ -22,5 +22,20 @@ The files are separated into two parts:
 - a `ui` part which contains the code of the react components 
 - a `stories` part which contains the description related to each component created in UI
 
-![output-onlinepngtools (2)](https://user-images.githubusercontent.com/35332974/182799953-a8609155-525f-4ef0-bc20-2b4f9a05eb8a.png)
-
+```txt
+.
+├── src
+│   ├── adapters
+│   ├── assets      # icons/images/logos for components   
+│   ├── domain
+│   ├── event
+│   ├── hook
+│   ├── i18n
+│   └── ui
+└── stories.        # storybook code
+    ├── assets.     # icons/images/logos for stories
+    ├── atoms
+    ├── molecules
+    ├── templates
+    └── pages
+```
