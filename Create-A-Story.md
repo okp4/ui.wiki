@@ -33,9 +33,31 @@ In order of reading, you will find:
 - Properties with the affiliated ArgsTable
 - Each property must be detailed (description, default value if any, each property value detailed by a story in a canvas)
 - Responsiveness (optional)
-- Internationalization (optional - if the component comes with translations files, )
+- Internationalization (optional - if the component comes with translations files )
 - Prerequisites (optional)
 - Notes (optional: e.g. evolutions to come...)
+
+
+## 🇫🇷 🇬🇧 Internationalization
+
+If the component you have created is internationalized and comes with its translation files, then it is important to expose its translation keys in order to facilitate the developer's work.
+
+for example: 
+
+```
+##### **`myComponent_en.json`**
+
+{
+  "greetings": "Hello fellow data space invader! "
+}
+```
+
+We should also remember to add a link to the internationalization guide:
+
+```
+See <a href="?path=/docs/guidelines-internationalization--page">internationalization</a>
+for information on how to load translations.
+```
 
 ## ✏️ Story Example
 ```mdx
