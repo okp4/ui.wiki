@@ -64,15 +64,15 @@ Example of use:
 ```tsx
 <Canvas isColumn>
   <Story name="Controlled">
-    {args => {
-      const [value, setValue] = useState('I am controlled: value is passed by my parent')
+    {() => {
+      const [value, setValue] = useState('I am controlled!')
       const handleChange = event => {
         setValue(event.target.value)
         console.log(`My new value is : ${event.target.value}`)
       }
       return (
         <div style={{ display: 'flex', justifyContent: 'center', maxWidth: '100%' }}>
-          <TextField value={value} onChange={handleChange} fullWidth />
+          <TextField value={value} onChange={handleChange} />
         </div>
       )
     }}
@@ -82,8 +82,7 @@ Example of use:
 
 This is what the developer will see:
 
-![Capture d’écran 2022-08-05 à 10 42 54](https://user-images.githubusercontent.com/35332974/183039200-3d51fb98-ee52-4d7e-b4b6-f5720a2743ae.png)
-
+<img width="810" alt="image" src="https://user-images.githubusercontent.com/107192362/185365510-7ce6fff8-5721-4205-85dd-115b623faffc.png">
 
 ## ☀️ 🌚 Theme Switcher
 
@@ -104,6 +103,8 @@ Examples:
 ![light](https://user-images.githubusercontent.com/35332974/183033143-5ff4d6cf-ce7b-4cfc-8235-9866b8465062.png)
 ![dark](https://user-images.githubusercontent.com/35332974/183033139-4691b486-afdb-4e58-af56-05741abb8e47.png)
 
+<img width="798" alt="image" src="https://user-images.githubusercontent.com/107192362/185366150-c0f3b6ab-9afb-4764-b405-fab205544892.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/107192362/185366043-a44fc734-9d2f-4f27-a255-b1c81be6dda8.png">
 
 ## 🇫🇷 🇬🇧 Internationalization
 
@@ -142,17 +143,33 @@ Here is how to disable a control:
 
 ```jsx
 <Story
-  name="Overview"
+  name="Usage"
   argTypes={{
-    lastElement: {
-      control: false,
-      table: {
-        type: { summary: 'JSX.Element' }
-      }
+    onChange: {
+      control: false
+    },
+    inputRef: {
+      control: false
+    },
+    rightIcon: {
+      control: false
+    },
+    value: {
+      control: { type: 'select' },
+      options: ['string', ['array', 'of', 'string']]
     }
   }}
+  args={{
+    placeholder: "I'm a placeholder!",
+    defaultValue: "I'm set with a default value",
+    value: undefined
+  }}
 >
-  {args => <Footer lastElement={renderBrandLink()} />}
+  {args => (
+    <div style={{ display: 'flex', justifyContent: 'center', maxWidth: '100%' }}>
+      <TextField {...args} />
+    </div>
+  )}
 </Story>
 
 ```
