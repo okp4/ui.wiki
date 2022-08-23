@@ -42,8 +42,8 @@ In order of reading, you will find:
 - A stable/unstable badge 
 - A complete description
 - Overview of the component with an affiliated story
-- Properties with the affiliated ArgsTable
-- Each property must be detailed (description, default value if any, each property value detailed by a story in a canvas)
+- Properties table of the overview story
+- Detailed presentation of each story with a description, default value if any, dedicated story in canvas
 - Responsiveness (optional)
 - Internationalization (optional - if the component comes with translations files )
 - Prerequisites (optional)
@@ -133,9 +133,9 @@ The component you want to expose contains properties.
 
 It is important that the developer can modify and play with these properties in order to see the component evolve according to the values passed to these props.
 
-Basically, controls are allowed for each property, but you can also disable them if it doesn't make sense.
+Basically, controls are allowed for each property, but you can also disable them if they don't make sense.
 
-Indeed, we disable them when it is a property that can receive a JSX element for example, or for a function... 
+We often disable them when it is a property that can receive a JSX element for example, or for a function. 
 
 The developer will find it easier to modify `isOpened` which is a Boolean property or select a size rather than creating a JSX element and passing it to the property only to test the component.
 
