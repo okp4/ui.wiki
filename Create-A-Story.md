@@ -173,12 +173,13 @@ Here is how to disable a control:
 </Story>
 
 ```
+Make sure as well that you pass properties with their default value in args for those who have them. This makes the argsTable display the default value correctly.
 
 ## 🎨 Story Guidelines
 We want our stories to be easily read! That's why we have some few guidelines when it comes to the styling and structuring of the story content:
 - Stories should as much as possible be ordered in the same way as they appear in the property table.
 - Stories should be light and easy to understand. Stick to the essentials and try not to be too technical, it's a story after all.
-- `Properties` should be highlighted using back tics, **values** and **components** in bold, _details_ such as _default_ in italic.
+- `Properties` should be highlighted using back tics and **values** in bold.
 - Get inspired by other stories! This will also help uniforming stories by using the same format and vocabulary.
 
 ## ✏️ Story Example
