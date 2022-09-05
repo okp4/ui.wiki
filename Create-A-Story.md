@@ -91,7 +91,7 @@ It should be positioned above each story in order not to confuse it as a part of
 
 ```jsx
 <ThemeProvider>
-  <div style={{ padding: '20px 30px' }}>
+  <div className="story-theme-switcher">
     <ThemeSwitcher />
   </div>
   <Story />
